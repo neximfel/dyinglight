@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    position: fixed;
+    display: flex;
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    align-items: center;
+    padding: 20px;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.logo h1{
+    font-size: 32px;
+    margin: 0;
+}
+
+.container{
+    flex: 1;
+}
+
+nav{
+    display: flex;
+    gap: 40px;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 16px;
+    
+}
+
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.maincon{
+    display: flex;
+    padding: 20px;
+    gap: 40px;
+}
+
+.sec1{
+    flex: 1;
+    display: flex;
+    margin-top: 100px;
+    flex-direction: column;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.sec2{
+    flex: 1;
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.photoleft{
+    width: 80%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.photo11{
+    width: 90%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.photoright{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.photo21{
+    max-width: 80%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.textmain{
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 80%;
+    text-align: left;
+    margin: 0;
+}
+
+.prodsec{
+    padding: 0px 20px;
+    background-color: #f8f9fa;
+    flex-direction: column;
+}
+
+.prodtitle{
+    text-align: center;
+    font-size: 36px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.prodcon{
+    display: flex;
+    justify-content: center;
+    gap: 500px;
+    flex-wrap: wrap;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.prodcard{
+    background: white;
+    border-radius: 12px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+.prodimage{
+    height: 200px;
+}
+
+.prodimage img{
+    width: 100%;
+    height: 100%;
+}
+
+.prodinfo{
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.prodtitle{
+    font-size: 18px;
+    color: #000000;
+    margin: 0;
+}
+
+.prodauthor{
+    color: #000000;
+    font-size: 14px;
+    margin: 0;
+}
+
+.proddesc{
+    color: #000000;
+    font-size: 14px;
+    margin: 0;
+    flex: 1;
+}
+
+.prodprice{
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.buybutton{
+    background: #000000;
+    color: white;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
